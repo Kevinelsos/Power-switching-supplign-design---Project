@@ -1,0 +1,15 @@
+*
+R1 N001 ref 1k
+R2 N003 ref 39
+C1 N001 N003 100n
+R3 N002 N001 10k
+C2 out N001 330p
+C3 out N002 10n
+X§U1 in N001 vcc1 0 out level1 Avol=1Meg GBW=10Meg Vos=0 En=0 Enk=0 In=0 Ink=0 Rin=500Meg ;§pnba In+)In-)V+)V-)OUT
+V1 in 0 AC 1
+V2 ref 0 758m
+.ac dec 10k 1 1Meg
+* Library below included based on ModelFile attribute of instance X§U1 (C:\Users\kevin\AppData\Local\LTspice\lib\sym\OpAmps\UniversalOpAmp.asy)
+.lib UniversalOpAmp1.lib
+.backanno
+.end
